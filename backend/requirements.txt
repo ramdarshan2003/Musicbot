@@ -1,0 +1,13 @@
+flask
+flask-cors
+python-dotenv
+librosa
+numpy
+scipy
+soundfile
+yt-dlp
+requests
+gradio_client
+google-generativeai
+pydub
+audioread
